@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hana-green: #008485;
+  --color-hana-silver: #C0C0C0;
+  --color-hana-gold: #D4AF37;
+  --color-kakao-yellow: #FEE500;
+  --color-kakao-brown: #3A1D1D;
+  --color-premium-dark: #0F172A;
+  --color-premium-slate: #1E293B;
+  --color-premium-blue: #1e3a8a;
+  --color-premium-gold: #fbbf24;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-lg border border-white/20;
+  }
+
+  .glass-card {
+    @apply bg-slate-800/50 backdrop-blur-md border border-slate-700/50 shadow-xl;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-premium-dark text-white font-sans antialiased;
+  }
+}
